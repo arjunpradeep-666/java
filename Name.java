@@ -1,0 +1,10 @@
+public class Name
+{
+    public static void main(String args[])
+    {
+        int age=10;
+        String name="Binu";
+        System.out.println("Age:"+age);
+        System.out.println("Name:"+name);
+    }
+}
